@@ -1,1 +1,1 @@
-I'm working on a [NeXosim](https://github.com/asynchronics/nexosim), a "Tokio for discrete-event simulations", in which its possible to setup a bench of asynchronous models, schedule error at an exact nanosecond of a test and check, will the simulation recover as planned.
+I'm working on [NeXosim](https://github.com/asynchronics/nexosim), a "Tokio for discrete-event simulations", in which it's possible to assemble a bench of asynchronous models, schedule an error at an exact nanosecond of a test, and verify that the system's central software will recover as planned.
